@@ -28,7 +28,7 @@ sudo apt install terraform
 ##Kubectl
 sudo curl -LO "https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/linux/amd64/kubectl"
 sudo cp -p ./kubectl /usr/local/bin/kubectl
-sudo chmod 700 /usr/local/bin/kubectl
+sudo chmod 755 /usr/local/bin/kubectl
 
 ##Download eksctl
 curl --silent --location "https://github.com/weaveworks/eksctl/releases/latest/download/eksctl_$(uname -s | tr '[:upper:]' '[:lower:]')_amd64.tar.gz" | tar xz -C /tmp
